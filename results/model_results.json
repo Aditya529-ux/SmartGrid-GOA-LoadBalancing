@@ -1,0 +1,62 @@
+{
+  "RandomForest": {
+    "RMSE": 28.1157,
+    "MAE": 21.512,
+    "R2": 0.9908,
+    "MAPE": 1.3729
+  },
+  "SVR": {
+    "RMSE": 54.3925,
+    "MAE": 43.2607,
+    "R2": 0.9656,
+    "MAPE": 2.731
+  },
+  "XGBoost": {
+    "RMSE": 21.5,
+    "MAE": 16.0504,
+    "R2": 0.9946,
+    "MAPE": 1.0208
+  },
+  "LSTM": {
+    "RMSE": 35.7989,
+    "MAE": 26.5575,
+    "R2": 0.9851,
+    "MAPE": 1.6777
+  },
+  "QuantileGBR": {
+    "RMSE": 22.9741,
+    "MAE": 17.2464,
+    "R2": 0.9939,
+    "MAPE": null,
+    "coverage": 0.8045,
+    "width_MW": 60.1727
+  },
+  "_meta": {
+    "best_model": "XGBoost",
+    "train_rows": 95120,
+    "test_rows": 23780,
+    "n_features": 22,
+    "split_date": "2015-11-16 03:00:00",
+    "goa": {
+      "peak_before": 2820.654296875,
+      "peak_after": 2483.4971710723926,
+      "peak_pct": -11.95,
+      "cost_before": 5457058.139641114,
+      "cost_after": 5040589.87434146,
+      "cost_pct": -7.63,
+      "par_before": 1.7904832130381967,
+      "par_after": 1.7030489559434991,
+      "var_before": 85287.75,
+      "var_after": 63125.270912978296,
+      "best_model": "XGBoost",
+      "best_fitness": 0.8879097424794342,
+      "max_ramp_rate": 236.30389589661002,
+      "grid_max": 3102.7197265625005,
+      "load_min": 635.1317138671875,
+      "ramp_violations": 167,
+      "cap_violations": 0,
+      "floor_violations": 0,
+      "feasible": false
+    }
+  }
+}

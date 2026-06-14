@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+  \centering
+  \caption{Performance comparison of forecasting models on the DUQ hourly load dataset (test set, 2005--2018). Best result per metric shown in bold.}
+  \label{tab:model_comparison}
+  \begin{tabular}{lrrrr}
+    \toprule
+    \textbf{Model} & \textbf{RMSE (MW)$\downarrow$} & \textbf{MAE (MW)$\downarrow$} & \textbf{$R^2$$\uparrow$} & \textbf{MAPE (\%)$\downarrow$} \\
+    \midrule
+    Random Forest & 28.12 & 21.51 & 0.9908 & 1.37 \\
+    XGBoost & \textbf{21.50} & \textbf{16.05} & \textbf{0.9946} & \textbf{1.02} \\
+    SVR & 54.39 & 43.26 & 0.9656 & 2.73 \\
+    LSTM & 35.80 & 26.56 & 0.9851 & 1.68 \\
+    \bottomrule
+  \end{tabular}
+  \begin{tablenotes}
+    \small
+    \item Bold = best result per metric.
+    \item $\downarrow$ lower is better; $\uparrow$ higher is better.
+    \item Dataset: DUQ hourly load (2005--2018), 80/20 chronological split.
+  \end{tablenotes}
+\end{table}
